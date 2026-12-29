@@ -1,5 +1,7 @@
 # EditFlow3D
 
+**AAAI 2027 · Oral Presentation**
+
 [Interactive project page](https://abyss7893.github.io/EditFlow3D/) · [论文摘要](https://arxiv.org/abs/2608.03179) · [论文及附录](https://arxiv.org/pdf/2608.03179)
 
 这是论文展示用的静态网站。站点自带全部 16 组模型、预览图、字体和渲染库。运行时只请求当前选中的一对 GLB，无需安装 npm 依赖或运行推理服务。
